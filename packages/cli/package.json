@@ -1,0 +1,39 @@
+{
+  "name": "@navis/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "navis": "./dist/index.js",
+    "nav": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json && node -e \"require('node:fs').chmodSync('dist/index.js', 0o755)\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@navis/shared": "workspace:*",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": {
+    "@navis/core": "workspace:*",
+    "@navis/daemon": "workspace:*"
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+coverage/
+
+# macOS / Editor
+.DS_Store
+*.swp
+*.swo
+
+# Environment / Local secrets
+.env
+.env.*
+.navis/
+
+# SwiftPM / Xcode
+apps/NavisApp/.build/
+apps/NavisApp/.swiftpm/
+*.xcodeproj
+*.xcworkspace

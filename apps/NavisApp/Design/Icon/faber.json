@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "name": "Navis",
+  "bundleIdentifier": "local.navis.app",
+  "canvasSize": 1024,
+  "targets": [
+    "apple"
+  ],
+  "background": {
+    "fullBleedImage": {
+      "assetPath": "bg_gravitas.png"
+    }
+  },
+  "appearanceBackgrounds": [],
+  "platformBackgroundStyles": [],
+  "foregroundLayers": [
+    {
+      "id": "C1000001-0000-4000-8000-000000000001",
+      "name": "Outer Sovereign Hull",
+      "assetPath": "layer1.png",
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotationDegrees": 0,
+      "opacity": 1.0,
+      "glass": true,
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.18
+      },
+      "contactShadow": {
+        "kind": "neutral",
+        "opacity": 0.35
+      }
+    },
+    {
+      "id": "C1000002-0000-4000-8000-000000000002",
+      "name": "Inner Deck Prow",
+      "assetPath": "layer2.png",
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotationDegrees": 0,
+      "opacity": 1.0,
+      "glass": true,
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      },
+      "contactShadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      }
+    },
+    {
+      "id": "C1000003-0000-4000-8000-000000000003",
+      "name": "Sovereign Bridge Core",
+      "assetPath": "layer3.png",
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotationDegrees": 0,
+      "opacity": 1.0,
+      "glass": true,
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.0
+      },
+      "contactShadow": {
+        "kind": "neutral",
+        "opacity": 0.45
+      }
+    }
+  ],
+  "trayIcon": {
+    "source": {
+      "customAsset": {
+        "assetPath": "mark_template.png"
+      }
+    },
+    "renderingMode": "template-monochrome",
+    "templateStyle": "detail-cutout",
+    "opticalFit": "trimmed-ink",
+    "opticalCentering": true,
+    "opticalWeightCompensation": true,
+    "scale": 0.82,
+    "alphaThreshold": 0.15
+  }
+}
